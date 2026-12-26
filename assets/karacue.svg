@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="400" viewBox="0 0 1360 400" role="img" aria-labelledby="title desc">
+<title id="title">KaraCue</title>
+<desc id="desc">Two vocal takes combine over a continuous backing track. The retake changes a single phrase in the middle.</desc>
+<rect width="1360" height="400" fill="#0b2027" rx="26"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="64" y="66" width="90" height="90" rx="24" fill="#1a3840"/>
+<path d="M89 89V133M106 111L130 89" fill="none" stroke="#78ecc8" stroke-width="12" stroke-linecap="round"/>
+<path d="M106 111L130 133" stroke="#ff9e85" stroke-width="12" stroke-linecap="round"/>
+<text x="59" y="250" font-size="82" font-weight="700" fill="#ffffff" letter-spacing="-3">KaraCue</text>
+<text x="66" y="309" font-size="22" letter-spacing="4" font-weight="700" fill="#8caeb4">KIYA LAB</text>
+<path d="M472 58V342" stroke="#34505a" stroke-width="2"/>
+<g font-weight="700" font-size="19" fill="#b7cdd1" letter-spacing="1" text-anchor="end">
+<text x="634" y="103">TAKE 1</text><text x="634" y="176">TAKE 2</text><text x="634" y="241">BACKING</text><text x="634" y="328" fill="#ffffff">MIX</text>
+</g>
+<path d="M663.0 47v-13" stroke="#6f9299" stroke-width="2"/>
+<path d="M663.0 54V363" stroke="#234049"/>
+<path d="M682.5 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M702.0 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M721.5 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M741.0 47v-13" stroke="#6f9299" stroke-width="2"/>
+<path d="M741.0 54V363" stroke="#234049"/>
+<path d="M760.5 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M780.0 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M799.5 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M819.0 47v-13" stroke="#6f9299" stroke-width="2"/>
+<path d="M819.0 54V363" stroke="#234049"/>
+<path d="M838.5 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M858.0 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M877.5 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M897.0 47v-13" stroke="#6f9299" stroke-width="2"/>
+<path d="M897.0 54V363" stroke="#234049"/>
+<path d="M916.5 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M936.0 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M955.5 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M975.0 47v-13" stroke="#6f9299" stroke-width="2"/>
+<path d="M975.0 54V363" stroke="#234049"/>
+<path d="M994.5 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M1014.0 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M1033.5 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M1053.0 47v-13" stroke="#6f9299" stroke-width="2"/>
+<path d="M1053.0 54V363" stroke="#234049"/>
+<path d="M1072.5 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M1092.0 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M1111.5 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M1131.0 47v-13" stroke="#6f9299" stroke-width="2"/>
+<path d="M1131.0 54V363" stroke="#234049"/>
+<path d="M1150.5 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M1170.0 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M1189.5 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M1209.0 47v-13" stroke="#6f9299" stroke-width="2"/>
+<path d="M1209.0 54V363" stroke="#234049"/>
+<path d="M1228.5 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M1248.0 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M1267.5 47v-6" stroke="#6f9299" stroke-width="2"/>
+<path d="M1287.0 47v-13" stroke="#6f9299" stroke-width="2"/>
+<path d="M1287.0 54V363" stroke="#234049"/>
+<rect x="663" y="67.5" width="624" height="57" rx="8" fill="#1a3640" fill-opacity=".8"/>
+<rect x="663" y="140.5" width="624" height="57" rx="8" fill="#1a3640" fill-opacity=".8"/>
+<rect x="663" y="214.0" width="624" height="40" rx="8" fill="#1a3640" fill-opacity=".8"/>
+<rect x="663" y="283.0" width="624" height="74" rx="8" fill="#1a3640" fill-opacity=".8"/>
+<rect x="886" y="57" width="177" height="306" rx="10" stroke="#ffb19c" stroke-width="1.6" stroke-dasharray="5 6" fill="#ff9e85" fill-opacity=".06"/>
+<rect x="712" y="73" width="169" height="46" rx="5" fill="#78ecc8" opacity=".14"/>
+<path d="M716 93v6M722 91v10M728 87v18M734 83v26M740 82v28M746 83v26M752 87v18M758 92v8M764 93v6M770 86v20M776 80v32M782 79v34M788 83v26M794 89v14M800 88v16M806 86v20M812 86v20M818 90v12M824 90v12M830 87v18M836 86v20M842 88v16M848 89v14M854 83v26M860 79v34M866 84v24M872 90v12" stroke="#78ecc8" stroke-linecap="round" stroke-width="3.6" fill="none"/>
+<rect x="1069" y="73" width="165" height="46" rx="5" fill="#78ecc8" opacity=".14"/>
+<path d="M1073 92v8M1079 89v14M1085 87v18M1091 85v22M1097 87v18M1103 91v10M1109 90v12M1115 92v8M1121 86v20M1127 82v28M1133 83v26M1139 89v14M1145 86v20M1151 82v28M1157 82v28M1163 85v22M1169 90v12M1175 91v10M1181 90v12M1187 91v10M1193 89v14M1199 84v24M1205 80v32M1211 79v34M1217 84v24M1223 91v10M1229 94v4" stroke="#78ecc8" stroke-linecap="round" stroke-width="3.6" fill="none"/>
+<rect x="712" y="290" width="169" height="46" rx="5" fill="#78ecc8" opacity=".14"/>
+<path d="M716 310v6M722 308v10M728 304v18M734 300v26M740 299v28M746 300v26M752 304v18M758 309v8M764 310v6M770 303v20M776 297v32M782 296v34M788 300v26M794 306v14M800 305v16M806 303v20M812 303v20M818 307v12M824 307v12M830 304v18M836 303v20M842 305v16M848 306v14M854 300v26M860 296v34M866 301v24M872 307v12" stroke="#78ecc8" stroke-linecap="round" stroke-width="3.6" fill="none"/>
+<rect x="1069" y="290" width="165" height="46" rx="5" fill="#78ecc8" opacity=".14"/>
+<path d="M1073 309v8M1079 306v14M1085 304v18M1091 302v22M1097 304v18M1103 308v10M1109 307v12M1115 309v8M1121 303v20M1127 299v28M1133 300v26M1139 306v14M1145 303v20M1151 299v28M1157 299v28M1163 302v22M1169 307v12M1175 308v10M1181 307v12M1187 308v10M1193 306v14M1199 301v24M1205 297v32M1211 296v34M1217 301v24M1223 308v10M1229 311v4" stroke="#78ecc8" stroke-linecap="round" stroke-width="3.6" fill="none"/>
+<rect x="891" y="73" width="167" height="46" rx="5" fill="#78ecc8" opacity=".14"/>
+<path d="M895 92v8M901 90v12M907 87v18M913 86v20M919 87v18M925 91v10M931 89v14M937 91v10M943 86v20M949 82v28M955 83v26M961 89v14M967 86v20M973 82v28M979 82v28M985 85v22M991 89v14M997 92v8M1003 90v12M1009 91v10M1015 89v14M1021 84v24M1027 80v32M1033 78v36M1039 83v26M1045 90v12M1051 94v4" stroke="#78ecc8" stroke-linecap="round" stroke-width="3.6" fill="none"/>
+<rect x="891" y="146" width="167" height="46" rx="5" fill="#ff9e85" opacity=".14"/>
+<path d="M895 165v8M901 164v10M907 164v10M913 164v10M919 164v10M925 165v8M931 159v20M937 155v28M943 154v30M949 159v20M955 162v14M961 156v26M967 154v30M973 157v24M979 163v12M985 164v10M991 164v10M997 163v12M1003 161v16M1009 158v22M1015 155v28M1021 154v30M1027 156v26M1033 161v16M1039 166v6M1045 164v10M1051 164v10" stroke="#ff9e85" stroke-linecap="round" stroke-width="3.6" fill="none"/>
+<rect x="891" y="290" width="167" height="46" rx="5" fill="#ff9e85" opacity=".14"/>
+<path d="M895 309v8M901 308v10M907 308v10M913 308v10M919 308v10M925 309v8M931 303v20M937 299v28M943 298v30M949 303v20M955 306v14M961 300v26M967 298v30M973 301v24M979 307v12M985 308v10M991 308v10M997 307v12M1003 305v16M1009 302v22M1015 299v28M1021 298v30M1027 300v26M1033 305v16M1039 310v6M1045 308v10M1051 308v10" stroke="#ff9e85" stroke-linecap="round" stroke-width="3.6" fill="none"/>
+<path d="M671 232v4M677 231v6M683 231v6M689 230v8M695 230v8M701 231v6M707 230v8M713 228v12M719 226v16M725 225v18M731 226v16M737 228v12M743 229v10M749 226v16M755 225v18M761 225v18M767 227v14M773 228v12M779 229v10M785 230v8M791 231v6M797 231v6M803 232v4M809 229v10M815 228v12M821 228v12M827 230v8M833 228v12M839 226v16M845 224v20M851 225v18M857 226v16M863 228v12M869 229v10M875 230v8M881 228v12M887 225v18M893 222v24M899 221v26M905 222v24M911 226v16M917 229v10M923 224v20M929 222v24M935 222v24M941 224v20M947 227v14M953 229v10M959 230v8M965 228v12M971 227v14M977 226v16M983 226v16M989 226v16M995 228v12M1001 231v6M1007 230v8M1013 231v6M1019 230v8M1025 228v12M1031 229v10M1037 230v8M1043 230v8M1049 229v10M1055 228v12M1061 227v14M1067 225v18M1073 224v20M1079 225v18M1085 227v14M1091 230v8M1097 225v18M1103 221v26M1109 220v28M1115 222v24M1121 226v16M1127 230v8M1133 227v14M1139 226v16M1145 225v18M1151 225v18M1157 225v18M1163 225v18M1169 226v16M1175 229v10M1181 229v10M1187 226v16M1193 224v20M1199 225v18M1205 227v14M1211 230v8M1217 231v6M1223 231v6M1229 232v4M1235 231v6M1241 230v8M1247 230v8M1253 231v6M1259 231v6M1265 232v4M1271 231v6M1277 232v4" stroke="#99b8ff" stroke-linecap="round" stroke-width="3.6" fill="none"/>
+<rect x="667" y="342" width="616" height="8" rx="4" fill="#99b8ff"/>
+</g></svg>
